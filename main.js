@@ -1,5 +1,5 @@
 const CORRECT_PASS = "1412";
-const SONG_TITLE = "sweet liquor - ấm (official video)";
+const SONG_TITLE = "time machine - mj apanay (ft. aren park)";
 const INTRO_DURATION_MS = 10000;
 const TARGET_VOLUME = 0.55;
 const FADE_IN_DURATION_MS = 2200;

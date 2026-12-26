@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Letter for Thanh Tú</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Dancing+Script:wght@500;600&family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-layer"></div>
+
+  <audio id="bg-music" loop preload="metadata">
+    <source src="accesst/music.mp3" type="audio/mpeg" />
+  </audio>
+
+  <div id="music-toast" class="music-toast" aria-live="polite">
+    <div class="music-icon">♪</div>
+    <div class="music-info">
+      <span class="music-label">Đang phát</span>
+      <span class="music-title" id="music-title"> sweet liquor - ấm (official video) </span>
+    </div>
+  </div>
+
+  <section id="intro-garden" class="intro-garden">
+    <canvas id="garden-canvas" class="garden-canvas" aria-hidden="true"></canvas>
+    <div class="intro-sunlight" aria-hidden="true"></div>
+    <div class="intro-caption-wrap">
+      <div class="intro-caption">For Thanh Tú...</div>
+      <div class="intro-divider" aria-hidden="true"></div>
+    </div>
+    <button type="button" id="skip-intro" class="skip-intro">Chạm để mở →</button>
+  </section>
+
+  <main id="envelope-stage" class="stage hidden">
+    <div class="envelope-wrapper" id="envelope-wrapper">
+      <div class="envelope">
+        <div class="envelope-flap"></div>
+        <div class="envelope-body">
+          <div class="wax-seal">Open</div>
+        </div>
+      </div>
+
+      <form id="pass-form" class="pass-card" autocomplete="off">
+        <h2>Có một lá thư dành cho bạn</h2>
+        <p class="pass-hint">Nhập mật khẩu để mở lá thư </p>
+        <div class="input-group">
+          <input
+            type="password"
+            id="pass-input"
+            inputmode="numeric"
+            maxlength="4"
+            placeholder="••••"
+            aria-label="Mật khẩu mở thư"
+          />
+          <button type="submit" id="open-btn">Mở thư</button>
+        </div>
+        <p id="error-msg" class="error-msg" aria-live="polite"></p>
+      </form>
+    </div>
+  </main>
+
+  <section id="letter-stage" class="stage hidden">
+    <article class="letter-paper">
+      <button
+        type="button"
+        id="music-toggle"
+        class="music-toggle"
+        aria-label="Bật hoặc tắt nhạc"
+      >♪</button>
+
+      <div class="letter-content">
+        <p class="letter-date">Hà Nội 26/12/2026</p>
+        <div class="letter-ornament" aria-hidden="true"><span>✦</span></div>
+        <p class="greeting">Dear Thanh Tú,</p>
+
+        <p>I'm really happy that you've taken the time to read this letter. Well, the story isn't really that long. You already had a boyfriend and somehow managed to keep it from me, even though I knew from the very beginning.</p>
+
+        <p>I sincerely hope he loves you wholeheartedly, knows how to comfort you, and treats you with all the care and affection you deserve. But there's something about you that I hope you can change, too. When you're in love, don't let your imagination run too wild or overthink everything, because sometimes that can lead both of you to a point where you have to walk away.</p>
+
+        <p>I also hope that you and Cường will always be happy and healthy.</p>
+
+        <p>And now, I want to be honest about something. I once had feelings for you, even during the darkest and most difficult days of your life. I wanted to be the person who stayed by your side. But I never understood why you couldn't give me a straightforward answer. It has quietly hurt me for the past two years.</p>
+
+        <p>It's difficult to put into words what it feels like to say "I love you" at this point. I know we're no longer anything to each other, and somehow, seeing you with someone else has hurt me. It's almost ridiculous, isn't it?</p>
+
+        <p>Anyway, I hope you'll take good care of yourself. Stay healthy, don't cry or feel lonely anymore, and please take good care of Mun, Sữa, and Cam. I hope all three of them stay healthy, too.</p>
+
+        <p>Oh, and I almost forgot about your family. I wish everyone in your family good health and hope there will be fewer arguments from now on. I also hope that you and your dad can both stay calm and find a way to talk things through peacefully, even during family dinners.</p>
+
+        <p>Finally, you and I once shared so much time together, and I truly loved and cared about you. It was never just friendship to me. I genuinely loved you.</p>
+
+        <p>And I hope that, over the next few years, I'll still be here, living my life, and somehow find a way to forget you.</p>
+
+        <p class="closing">Take care of yourself, Tú.</p>
+        <div class="letter-footer" aria-hidden="true">
+          <div class="letter-wax-seal">T·T</div>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <script src="main.js"></script>
+</body>
+</html>
